@@ -1,0 +1,6 @@
+{
+  "name": "Gamma AI - Web & Presentation Builder with Site Downloader",
+  "description": "Create stunning AI-powered websites, presentations, and documents with visual block editing, rich themes, and instant file export (complete website ZIP bundle, standalone HTML, PDF, and code).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
